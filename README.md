@@ -19,8 +19,8 @@ https://nextjs.org/learn/react-foundations
 
 ## 📚 Conteúdo
 
-- [ ] Chapter 1 - What is React and Next.js?
-- [ ] Chapter 2 - Rendering User Interfaces (UI)
+- [x] Chapter 1 - What is React and Next.js?
+- [x] Chapter 2 - Rendering User Interfaces (UI)
 - [ ] Chapter 3 - Updating the UI with JavaScript
 - [ ] Chapter 4 - Getting Started with React
 - [ ] Chapter 5 - Building UI with Components
