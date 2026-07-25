@@ -26,7 +26,6 @@ https://nextjs.org/learn/react-foundations
 - [x] Chapter 5 - Building UI with Components
 - [x] Chapter 6 - Displaying Data with Props
 - [ ] Chapter 7 - Adding Interactivity with State
-- [x] Extra Lesson - Passing JSX as Children
 - [ ] Chapter 8 - From React to Next.js
 - [ ] Chapter 9 - Installing Next.js
 - [ ] Chapter 10 - Server and Client Components
@@ -41,13 +40,13 @@ https://nextjs.org/learn/react-foundations
 
 ---
 
-## ✨ Lições extras
-
-### Extra Lesson - Passing JSX as Children
-
 ## 📁 Estrutura do projeto
 
 À medida que cada capítulo for concluído, o projeto será atualizado para refletir os conceitos apresentados na documentação oficial.
+
+## ✨ Lições extras
+
+### Extra Lesson - Passing JSX as Children
 
 A lição extra está em `children-demo/` e apresenta como passar JSX aninhado
 para um componente através da prop especial `children`.
