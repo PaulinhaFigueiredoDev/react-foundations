@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chapter 5 - Components in React</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@latest?dev",
+          "react-dom/client": "https://esm.sh/react-dom@latest/client?dev",
+          "react/jsx-runtime": "https://esm.sh/react@latest/jsx-runtime?dev"
+        }
+      }
+    </script>
+    <script src="https://unpkg.com/@babel/standalone@latest/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="text/babel" data-type="module" data-presets="react">
+      import React from "react";
+      import { createRoot } from "react-dom/client";
+
+      const domNode = document.getElementById("app");
+
+      function H1(){
+        return <h1>Desenvolver. Visualizar. Enviar.</h1>;
+      }
+
+      function Header() {
+        return <H1 />;
+      }
+
+      function Footer() {
+        return (
+          <footer>
+            <p>© 2024 Desenvolver. Visualizar. Enviar.</p>
+          </footer>
+        );
+      }
+
+      function HomePage() {
+        return (
+          <div>
+            {/* Nesting the Header component */}
+            <Header />
+            <Footer />
+          </div>
+        );
+      }
+
+      const root = createRoot(domNode);
+
+      root.render(<HomePage />);
+    </script>
+  </body>
+</html>
