@@ -4,7 +4,7 @@ Este projeto foi usado para estudar composição de componentes React e a prop e
 
 ## Como executar
 
-Na pasta `children-demo`, execute:
+Na pasta `extra-lessons/children-demo`, execute:
 
 ```bash
 npm run dev
@@ -149,7 +149,7 @@ O `Avatar.jsx` usa `utils.js`, enquanto o `App.jsx` usa `Avatar.jsx`.
 ## Estrutura
 
 ```text
-children-demo/
+extra-lessons/children-demo/
 ├── src/
 │   ├── App.jsx
 │   ├── Avatar.jsx
