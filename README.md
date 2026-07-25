@@ -48,7 +48,7 @@ https://nextjs.org/learn/react-foundations
 
 ### Extra Lesson - Passing JSX as Children
 
-A lição extra está em `children-demo/` e apresenta como passar JSX aninhado
+A lição extra está em `extra-lessons/children-demo/` e apresenta como passar JSX aninhado
 para um componente através da prop especial `children`.
 
 Nesta lição foram praticados:
