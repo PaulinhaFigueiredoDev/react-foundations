@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  margin: 20px;
+  padding: 20px;
+  border: 2px solid #646cff;
+  border-radius: 12px;
+}
+
+.avatar {
+  display: block;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
