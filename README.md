@@ -61,6 +61,24 @@ Nesta lição foram praticados:
 - organização com `import`, `export` e uma função utilitária;
 - execução de um projeto React com Vite.
 
+### Extra Lesson - State: A Component's Memory
+
+A lição está em `extra-lessons/state-components-memory/` e explora como o
+estado permite que um componente React se lembre de informações entre as
+renderizações.
+
+Conceitos estudados:
+
+- `useState`;
+- atualização da interface após eventos;
+- navegação entre esculturas;
+- limites dos índices da lista;
+- botões `Anterior` e `Próximo`;
+- desabilitação de ações nos limites da lista;
+- organização de dados em `data.js`.
+
+Documentação: [State: A Component's Memory](https://react.dev/learn/state-a-components-memory)
+
 ---
 
 ## 📌 Referência
