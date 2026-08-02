@@ -1,0 +1,10 @@
+# Dependências instaladas localmente
+node_modules/
+
+# Saída gerada pelo Vite
+dist/
+
+# Arquivos locais do sistema/editor
+.DS_Store
+.env
+.env.local

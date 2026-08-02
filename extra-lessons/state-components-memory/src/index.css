@@ -27,3 +27,12 @@ button {
   padding: 0.5rem 1rem;
   cursor: pointer;
 }
+
+button:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
