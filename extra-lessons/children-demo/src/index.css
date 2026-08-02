@@ -15,3 +15,8 @@ body {
   object-fit: cover;
   margin-bottom: 12px;
 }
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}

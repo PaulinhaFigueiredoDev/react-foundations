@@ -26,9 +26,9 @@ https://nextjs.org/learn/react-foundations
 - [x] Chapter 5 - Building UI with Components
 - [x] Chapter 6 - Displaying Data with Props
 - [x] Chapter 7 - Adding Interactivity with State
-- [ ] Chapter 8 - From React to Next.js
-- [ ] Chapter 9 - Installing Next.js
-- [ ] Chapter 10 - Server and Client Components
+- [x] Chapter 8 - From React to Next.js
+- [x] Chapter 9 - Installing Next.js
+- [x] Chapter 10 - Server and Client Components
 
 ---
 
@@ -42,7 +42,17 @@ https://nextjs.org/learn/react-foundations
 
 ## 📁 Estrutura do projeto
 
-À medida que cada capítulo for concluído, o projeto será atualizado para refletir os conceitos apresentados na documentação oficial.
+Cada pasta de capítulo registra os conceitos apresentados na documentação oficial:
+
+- `chapter-01-react-nextjs/` — leitura sobre React e Next.js;
+- `chapter-02-rendering-ui/` — criação de uma interface com JavaScript e DOM;
+- `chapter-03-javascript-ui/` — atualização da interface com React;
+- `chapter-04-react/` — primeiros passos com React;
+- `chapter-05-components/` — componentes;
+- `chapter-06-props/` — props e exibição de dados;
+- `chapter-07-state/` — interatividade e estado.
+
+Os capítulos 8–10 foram concluídos por meio de leitura e estudo da documentação oficial e ainda não possuem exemplos práticos neste repositório.
 
 ## ✨ Lições extras
 
@@ -63,21 +73,32 @@ Nesta lição foram praticados:
 
 ### Extra Lesson - State: A Component's Memory
 
-A lição está em `extra-lessons/state-components-memory/` e explora como o
-estado permite que um componente React se lembre de informações entre as
-renderizações.
+A lição extra está em `extra-lessons/state-components-memory/` e apresenta o
+estado como memória de um componente usando o hook `useState`.
 
-Conceitos estudados:
+Nesta lição foram praticados:
 
-- `useState`;
+- uso de `useState` para controlar o índice da escultura;
 - atualização da interface após eventos;
-- navegação entre esculturas;
-- limites dos índices da lista;
-- botões `Anterior` e `Próximo`;
-- desabilitação de ações nos limites da lista;
-- organização de dados em `data.js`.
+- navegação com os botões `Anterior` e `Próximo`;
+- proteção dos limites da lista com `disabled`;
+- estado independente em cada instância de `Gallery`;
+- mostrar e esconder detalhes com um segundo estado;
+- execução e build de um projeto React com Vite.
 
-Documentação: [State: A Component's Memory](https://react.dev/learn/state-a-components-memory)
+---
+
+## ♿ Acessibilidade
+
+O projeto aplica boas práticas básicas de acessibilidade, incluindo:
+
+- uso de HTML semântico;
+- definição do idioma das páginas;
+- textos alternativos nas imagens;
+- navegação por teclado;
+- foco visual em elementos interativos;
+- estados acessíveis nos botões;
+- uso de atributos ARIA quando necessário.
 
 ---
 

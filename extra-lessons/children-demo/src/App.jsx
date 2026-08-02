@@ -12,7 +12,7 @@ function Card({ children }) {
 
 export default function App() {
   return (
-    <>
+    <main>
       <Card>
         <Avatar
             size={100}
@@ -37,6 +37,6 @@ export default function App() {
         <h2>Outra informação</h2>
         <p>Este é outro conteúdo dentro do Card.</p>
       </Card>
-    </> 
+    </main>
   );
 }

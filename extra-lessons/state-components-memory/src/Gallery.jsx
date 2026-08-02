@@ -7,21 +7,23 @@ export default function Gallery() {
   const [showMore, setShowMore] = useState(false);
 
   function handleClick() {
-    setIndex(index + 1);
+    setIndex((currentIndex) => currentIndex + 1);
   }
 
   function handlePreviousClick() {
-    setIndex(index - 1);
+    setIndex((currentIndex) => currentIndex - 1);
   }
 
   function handleMoreClick() {
-    setShowMore(!showMore);
+    setShowMore((currentShowMore) => !currentShowMore);
   }
 
-  let sculpture = sculptureList[index];
+  const sculpture = sculptureList[index];
   return (
     <>
       <button
+        type="button"
+        aria-label="Mostrar escultura anterior"
         onClick={handlePreviousClick}
         disabled={index === 0}
       >
@@ -29,6 +31,8 @@ export default function Gallery() {
       </button>
 
       <button
+        type="button"
+        aria-label="Mostrar próxima escultura"
         onClick={handleClick}
         disabled={index === sculptureList.length - 1}
       >
@@ -44,8 +48,8 @@ export default function Gallery() {
         ({index + 1} of {sculptureList.length})
       </h3>
 
-      <button onClick={handleMoreClick}>
-        {showMore ? 'Hide' : 'Show'} details
+      <button type="button" onClick={handleMoreClick} aria-expanded={showMore}>
+        {showMore ? 'Esconder' : 'Mostrar'} detalhes
       </button>
       {showMore && <p>{sculpture.description}</p>}
 
@@ -53,6 +57,7 @@ export default function Gallery() {
         key={sculpture.url}
         src={sculpture.url}
         alt={sculpture.alt}
+        loading="lazy"
       />
     </>
   );
